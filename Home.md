@@ -44,3 +44,26 @@ El testing de software contribuye en gran parte a que los usuarios perciban la m
 5. La paradoja del pesticida. Si se ejecutan los mismos casos de prueba una y otra vez y sin ningún cambio, eventualmente estos dejarán de encontrar errores.
 6. El testing es totalmente dependiente del contexto. Es necesario adecuar las pruebas al contexto del objeto.
 7. La falacia de ausencia de errores.
+
+---
+
+## Plan de pruebas
+
+- Sirve para definir la estrategia de las pruebas y guía al equipo cómo probar la aplicación
+- Define el ¿qué? ¿cómo? ¿dónde? ¿quién?
+- Depende mucho de la complejidad del proyecto, por lo general para sprints cortos y con alcance muy definido un plan de pruebas lite o ágil es más que suficiente. Se hace un plan de pruebas para cada sprint.
+- Lo realiza el tester al principio del sprint en conjunto con el equipo de desarrollo.
+- Debe estar al alcance de todos.
+
+### Ejemplo de un plan de pruebas ágil
+
+- Alcance de las pruebas  
+Se refiere a qué necesidades se están probando, se debe definir muy bien qué historias de usuario o qué requisitos se están probando. Esta información la obtendremos de los BA (Business Analyst - Analistas de negocio) porque ellos ya escribieron las necesidades del cliente y estas a su vez vienen del dueño del producto. Basados en esa información es que comenzamos a definir que se va a probar.
+- Tipos de pruebas / estrategia  
+Un tipo de pruebas que se pueden dentro de proyectos ágiles son las pruebas de exploración, o sea, ir diseñando los casos de prueba a medida que se va explorando la aplicación.
+- Ambiente de la prueba  
+Esencialmente se debería tener el ambiente de la prueba. Las pruebas se hacen en ambientes de pruebas controlados, donde solo tiene acceso el equipo puede tener acceso al ambiente.
+- Datos de la prueba  
+Otra cosa esencial son los datos de prueba, si se necesitan. Los datos de prueba pueden ser nombres de usuarios, claves, emails.
+- Plan de riesgos  
+Plan de riesgos y cómo mitigarlo.
